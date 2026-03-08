@@ -1,5 +1,5 @@
 const msg =
-  "Chào Hữu Ly, hôm nay là 8/3/2026. Tớ muốn gửi đến Ly những lời chúc rạng rỡ nhất. Mong Ly luôn giữ được nụ cười tỏa nắng, và hãy nhớ rằng Ly là duy nhất, là tuyệt vời nhất. Chúc mừng ngày của Ly! ✨🌹";
+  "Chào Hữu Ly, hôm nay là 8/3/2026. Anh muốn gửi đến Ly những lời chúc rạng rỡ nhất. Mong em luôn giữ được nụ cười tỏa nắng, và hãy nhớ rằng em là duy nhất, là tuyệt vời nhất. Chúc mừng ngày của Ly! ✨🌹";
 
 const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
